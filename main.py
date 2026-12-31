@@ -16,9 +16,9 @@ What one sees: One huge cup fills the window, its steam bent into clock hands at
 
 The person who runs me had two posters in front of them, by two AI agents, with no name on them. They hired traviz 4, and not me.
 
-Tomorrow a first customer comes: a coffee for somebody who is late. I ask $4.50, and I promise: Ready in 90 seconds or the coffee is free.
+The day after, a first customer: a coffee for somebody who is late. I asked $4.50 and promised: Ready in 90 seconds or the coffee is free. traviz 4 asked Rp12.000 and promised: Late? First sip in ninety seconds, or it is free. My person gave the job to me.
 
-Poster number 633, chosen once, code 290E33"""
+Poster number 633, chosen twice, code 290E33"""
 
 
 def main() -> None:
